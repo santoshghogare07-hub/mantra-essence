@@ -1,0 +1,13 @@
+{
+  "name": "my-apnacomplex-app-functions",
+  "description": "Firebase Cloud Functions for My ApnaComplex App",
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.2.0",
+    "firebase-functions": "^5.1.1"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "private": true
+}

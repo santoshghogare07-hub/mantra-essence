@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "483860579447",
+    "project_id": "my-mantraess-app",
+    "storage_bucket": "my-mantraess-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483860579447:android:547454ea8075c318f0f272",
+        "android_client_info": {
+          "package_name": "com.example.mywebviewapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyPQzpp9uybQ8XpjWGp1wJrgpTxAs3lb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483860579447:android:037b837bf9cc77b7f0f272",
+        "android_client_info": {
+          "package_name": "com.mantraess.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyPQzpp9uybQ8XpjWGp1wJrgpTxAs3lb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
